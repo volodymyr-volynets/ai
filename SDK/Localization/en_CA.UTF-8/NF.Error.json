@@ -1,0 +1,5 @@
+{
+    "OneModelPerAgentDefault": "Only one default agent can be default!",
+    "OneModelPerProviderDefault": "Only one model per provider can be default!",
+    "OneProviderDefault": "Only one provider can be default!"
+}
